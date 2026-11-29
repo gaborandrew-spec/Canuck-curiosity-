@@ -1,8 +1,1 @@
-Canuck Curiosity — tiktok-site-verification
-Site: Canuck Curiosity (Canuck Curiosity Publisher app)
-Account: @wpg9115
-
-PLACEHOLDER — replace the contents of this file with the exact
-verification string downloaded from the TikTok for Developers
-portal (App > URL verification) when it is issued, then re-publish
-this site. Do not invent a verification string.
+tiktok-developers-site-verification=TdZh7m0jKpa3vGqRmJa8Wp7M1JC6cFvp
